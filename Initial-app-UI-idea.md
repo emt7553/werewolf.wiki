@@ -1,0 +1,1 @@
+![image](https://github.com/emt7553/werewolf/assets/113641348/d9e01355-3691-4773-b908-49df79bc4a42)
